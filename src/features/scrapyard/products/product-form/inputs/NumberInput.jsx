@@ -3,7 +3,7 @@ import { useState } from "react";
 const NumberInput = ({ prefix, style, ...props }) => {
   const [focused, setFocused] = useState(false);
   const focusStyle = focused
-    ? { borderColor: "#2563eb", boxShadow: "0 0 0 3px rgba(37,99,235,0.12)" }
+    ? { borderColor: "#2d6a4f", boxShadow: "0 0 0 3px rgba(45,106,79,0.12)" }
     : {};
 
   if (prefix) {

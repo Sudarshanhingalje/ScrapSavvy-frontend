@@ -1,10 +1,9 @@
 import { useEffect, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { Link } from "react-router-dom";
-import booklogo from "../../../assets/images/advimg2.png";
-import scrapsavvylogo from "../../../assets/images/scrapsavvylogo.png";
+import heroImage from "../../../assets/images/hero-pickup.webp";
+import scrapsavvylogo from "../../../assets/images/logo-web.webp";
 
-import frontpagevideo from "../../../assets/video/advvideo1.mp4";
 import ReviewMarquee from "../../../features/home/pages/ReviewMarquee";
 import "../../../features/home/styles/Front.css";
 import { getScrapRates } from "../../../features/scrapRates/redux/scrapRatesThunk";
@@ -101,48 +100,27 @@ function Frontpage() {
           </div>
         </div>
 
-        {/* ══ VIDEO COLUMN — center ══ */}
-        <div className="sp-hero__video">
-          <video
-            src={frontpagevideo}
-            autoPlay
-            loop
-            muted
-            playsInline
-            className="hero-video"
+        {/* ── Right col: artwork + stats ── */}
+        <div className="sp-hero__art">
+          <div className="hero-disc" />
+          <img
+            src={heroImage}
+            alt="ScrapSavvy pickup truck and a team member carrying a bin of scrap"
+            className="hero-art__img"
+            width="1200"
           />
-        </div>
-
-        {/* ── Right col — graphic ── */}
-        <div className="sp-hero__right">
-          <div className="hero-graphic">
-            <div className="hero-orbit">
-              <div className="hero-core">
-                <span className="hero-emoji">♻️</span>
+          <div className="hero-stats">
+            {[
+              ["5K+", "Pickups done"],
+              ["98%", "Satisfaction"],
+              ["12T", "Recycled"],
+              ["₹0", "Pickup fee"],
+            ].map(([num, label]) => (
+              <div className="stat-pill" key={label}>
+                <span className="stat-pill__num">{num}</span>
+                <span className="stat-pill__lbl">{label}</span>
               </div>
-            </div>
-
-            <div className="hero-stats hero-stats--right">
-              <div className="stat-pill">
-                <span className="stat-pill__num">5K+</span>
-                <span className="stat-pill__lbl">Pickups Done</span>
-              </div>
-              <div className="stat-pill">
-                <span className="stat-pill__num">98%</span>
-                <span className="stat-pill__lbl">Satisfaction</span>
-              </div>
-            </div>
-
-            <div className="hero-stats hero-stats--bottom">
-              <div className="stat-pill">
-                <span className="stat-pill__num">12T</span>
-                <span className="stat-pill__lbl">Recycled</span>
-              </div>
-              <div className="stat-pill">
-                <span className="stat-pill__num">₹0</span>
-                <span className="stat-pill__lbl">Pickup Fee</span>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </section>
@@ -228,9 +206,7 @@ function Frontpage() {
       <section className="sp-services">
         <div className="container">
           <span
-            className="section-label"
-            style={{ color: "rgba(200,87,42,0.85)" }}
-          >
+            className="section-label">
             What We Offer
           </span>
           <h2 className="section-title">Our Services</h2>
@@ -288,13 +264,6 @@ function Frontpage() {
             Free pickup · Instant payment · Zero hassle
           </p>
         </div>
-        <Link to="/" className="sp-nav__booklogo">
-          <img
-            src={booklogo}
-            alt="ScrapSavvy Logo"
-            className="sp-nav__booklogo-img"
-          />
-        </Link>
         <Link to="/signin" className="btn-white">
           Book a Collection →
         </Link>

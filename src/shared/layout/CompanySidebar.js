@@ -8,7 +8,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import scrapsavvylogo from "../../assets/images/scrapsavvylogo.png";
-import "../../static/Sidebar.css";
+import "../../Static/Sidebar.css";
 import { BRANDNAME } from "../utils/Utils";
 
 const CompanySidebar = () => {

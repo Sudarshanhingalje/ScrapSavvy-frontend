@@ -18,8 +18,8 @@
 .pf-input:focus,
 .pf-select:focus,
 .pf-textarea:focus {
-  border-color: #2563eb;
-  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+  border-color: #2d6a4f;
+  box-shadow: 0 0 0 3px rgba(45,106,79, 0.12);
 }
 
 .pf-select {
@@ -131,7 +131,7 @@
 }
 
 .pf-radio-opt--active {
-  border-color: #2563eb;
+  border-color: #2d6a4f;
   color: #1d4ed8;
   background: #eff6ff;
   font-weight: 600;

@@ -270,7 +270,7 @@ const FullTrackingPanel = ({ delivery }) => {
                       background: isCompleted
                         ? "#16a34a"
                         : isCurrent
-                          ? "#2563eb"
+                          ? "#2d6a4f"
                           : "#e2e8f0",
                       color: isCompleted || isCurrent ? "#fff" : "#94a3b8",
                       border: isCurrent ? "2px solid #93c5fd" : "none",
@@ -303,7 +303,7 @@ const FullTrackingPanel = ({ delivery }) => {
                       color: isCompleted
                         ? "#16a34a"
                         : isCurrent
-                          ? "#2563eb"
+                          ? "#2d6a4f"
                           : "#94a3b8",
                     }}
                   >
@@ -314,7 +314,7 @@ const FullTrackingPanel = ({ delivery }) => {
                     <div
                       style={{
                         fontSize: "11px",
-                        color: "#2563eb",
+                        color: "#2d6a4f",
                         marginTop: "2px",
                       }}
                     >

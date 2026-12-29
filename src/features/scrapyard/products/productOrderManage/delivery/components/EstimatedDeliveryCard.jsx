@@ -22,7 +22,7 @@ const EstimatedDeliveryCard = ({ estimatedDelivery }) => {
           style={{
             fontSize: "12px",
             fontWeight: "600",
-            color: "#3b82f6",
+            color: "#2d6a4f",
             textTransform: "uppercase",
             letterSpacing: "0.06em",
           }}

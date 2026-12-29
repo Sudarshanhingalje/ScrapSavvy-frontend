@@ -412,8 +412,8 @@ body {
 }
 
 .od-tl-current .od-tl-dot {
-  background: #2563eb;
-  box-shadow: 0 0 0 6px rgba(37, 99, 235, 0.15);
+  background: #2d6a4f;
+  box-shadow: 0 0 0 6px rgba(45,106,79, 0.15);
 }
 
 .od-tl-future .od-tl-dot {
@@ -638,7 +638,7 @@ body {
 }
 
 .od-email {
-  color: #2563eb;
+  color: #2d6a4f;
 }
 
 .od-address {

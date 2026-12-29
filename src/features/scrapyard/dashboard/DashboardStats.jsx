@@ -18,7 +18,7 @@ const DashboardStats = ({ stats = {} }) => {
       title: "Scrap Sold",
       value: `${Number(totalScrapSold).toLocaleString()} kg`,
       icon: "📦",
-      color: "#2563eb",
+      color: "#2d6a4f",
       bg: "#dbeafe",
     },
     {

@@ -19,15 +19,15 @@
 }
 
 .delivery-filter-btn:hover {
-  border-color: #2563eb;
-  color: #2563eb;
+  border-color: #2d6a4f;
+  color: #2d6a4f;
   background: #eff6ff;
 }
 
 .delivery-filter-btn.active {
-  background: #2563eb;
+  background: #2d6a4f;
   color: #fff;
-  border-color: #2563eb;
+  border-color: #2d6a4f;
 }
 
 .delivery-filter-btn.active-delivered {

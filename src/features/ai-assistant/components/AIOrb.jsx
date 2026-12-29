@@ -11,9 +11,9 @@ const AIOrb = ({ onOrbClick, isListening, isSpeaking }) => {
     hover: { scale: 1.1 },
     listen: {
       boxShadow: [
-        "0 8px 32px rgba(102, 126, 234, 0.4)",
-        "0 8px 32px rgba(102, 126, 234, 0.8)",
-        "0 8px 32px rgba(102, 126, 234, 0.4)",
+        "0 8px 32px rgba(45,106,79, 0.4)",
+        "0 8px 32px rgba(45,106,79, 0.8)",
+        "0 8px 32px rgba(45,106,79, 0.4)",
       ],
     },
   };

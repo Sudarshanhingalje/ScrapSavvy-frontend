@@ -17,6 +17,6 @@ export const calcQuality = (f) => {
 export const qualityLabel = (s) => {
   if (s < 30) return { text: "Poor", color: "#dc2626" };
   if (s < 60) return { text: "Fair", color: "#d97706" };
-  if (s < 80) return { text: "Good", color: "#2563eb" };
+  if (s < 80) return { text: "Good", color: "#2d6a4f" };
   return { text: "Excellent", color: "#16a34a" };
 };

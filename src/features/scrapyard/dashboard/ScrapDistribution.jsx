@@ -14,7 +14,7 @@ const ScrapDistribution = ({ data }) => {
 
         backgroundColor: [
           "#16a34a",
-          "#2563eb",
+          "#2d6a4f",
           "#ea580c",
           "#9333ea",
           "#e11d48",

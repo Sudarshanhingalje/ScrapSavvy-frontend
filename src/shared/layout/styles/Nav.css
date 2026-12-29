@@ -5,7 +5,7 @@
    ═══════════════════════════════════════ */
 :root {
   /* Brand */
-  --brand-primary: #86a0fd; /* Flipkart electric blue */
+  --brand-primary: #2d6a4f; /* Flipkart electric blue */
   --brand-secondary: #fb641b; /* Flipkart action orange */
   --brand-green: #388e3c; /* Success / eco green */
   --brand-yellow: #f9a825; /* Highlight amber */
@@ -91,12 +91,12 @@ header {
     background var(--dur) var(--ease),
     box-shadow var(--dur) var(--ease);
   border-radius: 0;
-  box-shadow: 0 2px 8px rgba(40, 116, 240, 0.25);
+  box-shadow: 0 2px 8px rgba(45,106,79, 0.25);
 }
 
 header.scrolled {
-  background: #1a5fd6;
-  box-shadow: 0 4px 20px rgba(40, 116, 240, 0.35);
+  background: #2d6a4f;
+  box-shadow: 0 4px 20px rgba(45,106,79, 0.35);
 }
 
 .header-content {
@@ -324,7 +324,7 @@ header.scrolled {
   background: linear-gradient(
     160deg,
     rgba(15, 23, 42, 0.72) 0%,
-    rgba(40, 116, 240, 0.35) 50%,
+    rgba(45,106,79, 0.35) 50%,
     rgba(15, 23, 42, 0.65) 100%
   );
 }
@@ -656,3 +656,8 @@ footer {
     font-size: 0.85rem;
   }
 }
+
+/* light brand header */
+header, header.scrolled { background: #ffffff; box-shadow: 0 1px 0 #d9e6cf; }
+.nav-item a { color: #17231c; }
+.nav-item a:hover { background: #ebf4e3; color: #173d2b; }

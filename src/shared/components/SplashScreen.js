@@ -1,5 +1,5 @@
 import logo from "../../assets/images/scrapsavvylogo.png";
-import "../../static/SplashScreen.css";
+import "../../Static/SplashScreen.css";
 
 const SplashScreen = () => {
   return (

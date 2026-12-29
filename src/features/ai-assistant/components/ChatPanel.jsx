@@ -122,7 +122,7 @@ const ChatPanel = ({
           style={{
             background: !textInput.trim()
               ? "#ccc"
-              : "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+              : "linear-gradient(135deg, #2d6a4f 0%, #173d2b 100%)",
           }}
         >
           <FiSend size={18} />

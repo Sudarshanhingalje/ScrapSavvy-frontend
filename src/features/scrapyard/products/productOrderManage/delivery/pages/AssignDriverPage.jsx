@@ -278,7 +278,7 @@ const AssignDriverPage = () => {
               disabled={loading || success}
               style={{
                 padding: "14px",
-                background: loading || success ? "#94a3b8" : "#2563eb",
+                background: loading || success ? "#94a3b8" : "#2d6a4f",
                 color: "#fff",
                 border: "none",
                 borderRadius: "10px",

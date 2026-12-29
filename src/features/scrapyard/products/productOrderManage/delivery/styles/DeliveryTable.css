@@ -42,7 +42,7 @@
 
 .delivery-table-action-btn {
   padding: 6px 14px;
-  background: #2563eb;
+  background: #2d6a4f;
   color: #fff;
   border: none;
   border-radius: 6px;
@@ -51,5 +51,5 @@
 }
 
 .delivery-table-action-btn:hover {
-  background: #1d4ed8;
+  background: #2d6a4f;
 }

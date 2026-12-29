@@ -6,7 +6,7 @@ export const STATUS_META = {
   },
 
   ACCEPTED: {
-    dot: "#3b82f6",
+    dot: "#2d6a4f",
     label: "Accepted",
     icon: "✅",
   },

@@ -85,7 +85,7 @@ const DeliveryManagementPage = () => {
               style={{
                 marginTop: "12px",
                 padding: "10px 20px",
-                background: "#2563eb",
+                background: "#2d6a4f",
                 color: "#fff",
                 border: "none",
                 borderRadius: "8px",

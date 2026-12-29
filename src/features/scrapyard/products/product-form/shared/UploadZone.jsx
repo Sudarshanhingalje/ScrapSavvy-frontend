@@ -50,7 +50,7 @@ const UploadZone = ({
         <p
           style={{
             fontSize: 12,
-            color: "#2563eb",
+            color: "#2d6a4f",
             fontWeight: 600,
             marginTop: 8,
           }}

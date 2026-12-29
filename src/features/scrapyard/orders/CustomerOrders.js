@@ -11,14 +11,14 @@ const S = {
   page: {
     display: "flex",
     minHeight: "100vh",
-    background: "#0f1a0f",
+    background: "#f7faf4",
     fontFamily: "'DM Sans', 'Segoe UI', sans-serif",
   },
   main: {
     flexGrow: 1,
     padding: "32px 28px",
     background:
-      "linear-gradient(145deg, #0f1a0f 0%, #132213 60%, #0e1b10 100%)",
+      "linear-gradient(145deg, #f7faf4 0%, #f1f7ec 60%, #ebf4e3 100%)",
     minHeight: "100vh",
     overflowY: "auto",
   },
@@ -44,31 +44,31 @@ const S = {
     margin: 0,
     fontSize: 24,
     fontWeight: 800,
-    color: "#e8f5e9",
+    color: "#173d2b",
     letterSpacing: "-0.5px",
   },
   subheading: {
     margin: 0,
     fontSize: 12,
-    color: "#81C784",
+    color: "#2d6a4f",
     fontWeight: 500,
     letterSpacing: 1.2,
     textTransform: "uppercase",
   },
   empty: {
     textAlign: "center",
-    color: "#4CAF50",
+    color: "#2d6a4f",
     padding: "60px 0",
     fontSize: 16,
     opacity: 0.6,
   },
   card: {
-    background: "linear-gradient(160deg, #1a2e1a 0%, #172717 100%)",
+    background: "linear-gradient(160deg, #ffffff 0%, #ffffff 100%)",
     border: "1px solid rgba(46,125,50,0.3)",
     borderRadius: 18,
     padding: 0,
     marginBottom: 20,
-    boxShadow: "0 8px 32px rgba(0,0,0,0.4)",
+    boxShadow: "0 8px 32px rgba(23,61,43,0.08)",
     overflow: "hidden",
     transition: "transform 0.2s, box-shadow 0.2s",
   },
@@ -83,14 +83,14 @@ const S = {
   scrapType: {
     fontSize: 17,
     fontWeight: 800,
-    color: "#e8f5e9",
+    color: "#173d2b",
     display: "flex",
     alignItems: "center",
     gap: 8,
   },
   orderId: {
     fontSize: 11,
-    color: "#66BB6A",
+    color: "#2d6a4f",
     fontWeight: 600,
     letterSpacing: 0.8,
     background: "rgba(46,125,50,0.18)",
@@ -108,8 +108,8 @@ const S = {
     marginBottom: 14,
   },
   metaChip: {
-    background: "rgba(255,255,255,0.05)",
-    border: "1px solid rgba(255,255,255,0.09)",
+    background: "rgba(23,61,43,0.05)",
+    border: "1px solid rgba(23,61,43,0.09)",
     borderRadius: 10,
     padding: "6px 14px",
     display: "flex",
@@ -118,14 +118,14 @@ const S = {
   },
   metaLabel: {
     fontSize: 9,
-    color: "#81C784",
+    color: "#2d6a4f",
     fontWeight: 700,
     textTransform: "uppercase",
     letterSpacing: 1,
   },
   metaValue: {
     fontSize: 14,
-    color: "#e8f5e9",
+    color: "#173d2b",
     fontWeight: 700,
   },
   statusBadge: (status) => {
@@ -133,32 +133,32 @@ const S = {
       PENDING: {
         bg: "rgba(255,193,7,0.15)",
         border: "#FFC107",
-        color: "#FFD54F",
+        color: "#92400e",
       },
       ACCEPTED: {
         bg: "rgba(33,150,243,0.15)",
         border: "#2196F3",
-        color: "#64B5F6",
+        color: "#1e40af",
       },
       SCHEDULED: {
         bg: "rgba(156,39,176,0.15)",
         border: "#9C27B0",
-        color: "#CE93D8",
+        color: "#6b21a8",
       },
       OUT_FOR_PICKUP: {
         bg: "rgba(255,111,0,0.15)",
         border: "#FF6F00",
-        color: "#FFB74D",
+        color: "#9a3412",
       },
       COMPLETED: {
         bg: "rgba(46,125,50,0.2)",
         border: "#2E7D32",
-        color: "#81C784",
+        color: "#2d6a4f",
       },
       REJECTED: {
         bg: "rgba(211,47,47,0.15)",
         border: "#D32F2F",
-        color: "#EF9A9A",
+        color: "#991b1b",
       },
     };
     const t = map[status] || map.PENDING;
@@ -187,7 +187,7 @@ const S = {
     border:
       ps === "PAID" ? "1px solid #2E7D32" : "1px solid rgba(255,111,0,0.5)",
     background: ps === "PAID" ? "rgba(46,125,50,0.2)" : "rgba(255,111,0,0.1)",
-    color: ps === "PAID" ? "#81C784" : "#FFB74D",
+    color: ps === "PAID" ? "#2d6a4f" : "#9a3412",
   }),
   imagesRow: {
     display: "flex",
@@ -201,7 +201,7 @@ const S = {
     borderRadius: 12,
     objectFit: "cover",
     border: "2px solid rgba(46,125,50,0.35)",
-    boxShadow: "0 3px 12px rgba(0,0,0,0.4)",
+    boxShadow: "0 3px 12px rgba(23,61,43,0.08)",
   },
   actionsRow: {
     display: "flex",
@@ -225,7 +225,7 @@ const S = {
         color: "#fff",
       },
       primary: {
-        bg: "linear-gradient(135deg,#1565C0,#1976D2)",
+        bg: "linear-gradient(135deg,#2d6a4f,#1976D2)",
         shadow: "rgba(21,101,192,0.4)",
         color: "#fff",
       },
@@ -236,13 +236,13 @@ const S = {
       },
       dark: {
         bg: "linear-gradient(135deg,#212121,#37474F)",
-        shadow: "rgba(0,0,0,0.4)",
+        shadow: "rgba(23,61,43,0.08)",
         color: "#fff",
       },
       outline: {
         bg: "transparent",
         shadow: "none",
-        color: "#81C784",
+        color: "#2d6a4f",
         border: "1px solid rgba(46,125,50,0.5)",
       },
     };
@@ -268,7 +268,7 @@ const S = {
     borderRadius: 8,
     border: "1px solid rgba(211,47,47,0.4)",
     background: "rgba(211,47,47,0.1)",
-    color: "#EF9A9A",
+    color: "#991b1b",
     fontSize: 15,
     cursor: "pointer",
     display: "flex",
@@ -284,7 +284,7 @@ const S = {
     gap: 6,
     fontSize: 14,
     fontWeight: 800,
-    color: "#66BB6A",
+    color: "#2d6a4f",
   },
   payBox: {
     width: "100%",
@@ -297,7 +297,7 @@ const S = {
   payTitle: {
     fontSize: 13,
     fontWeight: 800,
-    color: "#FFB74D",
+    color: "#9a3412",
     marginBottom: 12,
     display: "flex",
     alignItems: "center",
@@ -314,8 +314,8 @@ const S = {
     borderRadius: 10,
     border: active
       ? `1.5px solid ${color}`
-      : "1.5px solid rgba(255,255,255,0.12)",
-    background: active ? `${color}22` : "rgba(255,255,255,0.04)",
+      : "1.5px solid rgba(23,61,43,0.12)",
+    background: active ? `${color}22` : "rgba(23,61,43,0.04)",
     color: active ? color : "#aaa",
     fontSize: 13,
     fontWeight: 700,
@@ -324,7 +324,7 @@ const S = {
   }),
   selectedLabel: {
     fontSize: 12,
-    color: "#81C784",
+    color: "#2d6a4f",
     marginBottom: 10,
   },
   payBtn: {
@@ -352,7 +352,7 @@ const S = {
     zIndex: 1000,
   },
   modal: {
-    background: "linear-gradient(160deg,#1a2e1a,#132213)",
+    background: "linear-gradient(160deg,#ffffff,#f1f7ec)",
     border: "1px solid rgba(46,125,50,0.4)",
     borderRadius: 22,
     padding: 28,
@@ -363,7 +363,7 @@ const S = {
   modalTitle: {
     fontSize: 19,
     fontWeight: 800,
-    color: "#e8f5e9",
+    color: "#173d2b",
     marginBottom: 20,
     display: "flex",
     alignItems: "center",
@@ -375,7 +375,7 @@ const S = {
     borderRadius: 10,
     border: "1px solid rgba(46,125,50,0.35)",
     background: "rgba(0,0,0,0.3)",
-    color: "#e8f5e9",
+    color: "#173d2b",
     fontSize: 14,
     marginBottom: 12,
     outline: "none",
@@ -608,7 +608,7 @@ const CustomerOrders = () => {
                 </div>
                 <div style={S.metaChip}>
                   <span style={S.metaLabel}>Total Price</span>
-                  <span style={{ ...S.metaValue, color: "#FFB74D" }}>
+                  <span style={{ ...S.metaValue, color: "#9a3412" }}>
                     ₹{o.totalPrice}
                   </span>
                 </div>
@@ -705,7 +705,7 @@ const CustomerOrders = () => {
                           📱 UPI
                         </button>
                         <button
-                          style={S.modeBtn(paymentMode === "CASH", "#81C784")}
+                          style={S.modeBtn(paymentMode === "CASH", "#2d6a4f")}
                           onClick={() => setPaymentMode("CASH")}
                         >
                           💵 Cash
@@ -713,7 +713,7 @@ const CustomerOrders = () => {
                         <button
                           style={S.modeBtn(
                             paymentMode === "RAZORPAY",
-                            "#CE93D8",
+                            "#6b21a8",
                           )}
                           onClick={() => setPaymentMode("RAZORPAY")}
                         >

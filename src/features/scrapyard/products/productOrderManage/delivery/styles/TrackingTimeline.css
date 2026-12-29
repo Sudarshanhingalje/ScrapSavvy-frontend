@@ -70,8 +70,8 @@
 }
 
 .tracking-step-dot.current {
-  background: #2563eb;
-  border-color: #2563eb;
+  background: #2d6a4f;
+  border-color: #2d6a4f;
   color: #fff;
   box-shadow: 0 0 0 4px #dbeafe;
 }
@@ -98,7 +98,7 @@
 }
 
 .tracking-step-label.current {
-  color: #2563eb;
+  color: #2d6a4f;
 }
 
 .tracking-step-label.pending {
@@ -117,5 +117,5 @@
 }
 
 .tracking-step-sublabel.current {
-  color: #2563eb;
+  color: #2d6a4f;
 }

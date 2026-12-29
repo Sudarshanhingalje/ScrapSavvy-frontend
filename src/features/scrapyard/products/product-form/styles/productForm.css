@@ -72,7 +72,7 @@
 }
 
 .pf-btn-primary {
-  background: #1d4ed8;
+  background: #2d6a4f;
   color: #fff;
   border: none;
   border-radius: 8px;
@@ -103,7 +103,7 @@
 
 .pf-btn-ghost {
   background: transparent;
-  color: #2563eb;
+  color: #2d6a4f;
   border: none;
   padding: 6px 0;
   font-size: 12px;

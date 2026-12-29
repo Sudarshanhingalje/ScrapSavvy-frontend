@@ -5,8 +5,8 @@ const STATUS_BUTTONS = [
   {
     status: "PICKED_UP",
     label: "📦 Mark Picked Up",
-    bg: "#3b82f6",
-    hover: "#2563eb",
+    bg: "#2d6a4f",
+    hover: "#2d6a4f",
   },
   {
     status: "IN_TRANSIT",

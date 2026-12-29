@@ -5,7 +5,7 @@ import ContractManagement from "../../company/contracts/ContractManagement";
 import LiveRates from "../../company/dashboard/LiveRates";
 import Topbar from "../../company/dashboard/Topbar";
 
-import "../styles/companyDashboard.css";
+import "../styles/companydashboard.css";
 
 const CompanyDashboard = () => {
   return (

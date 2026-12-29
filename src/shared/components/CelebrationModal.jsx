@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import frontpageimg1 from "../../assets/images/frontpageimg1.png";
-import "../../static/CelebrationModal.css";
+import "../../Static/CelebrationModal.css";
 
 /**
  * CelebrationModal – Split Panel Style

@@ -117,7 +117,7 @@ const DeliveryDetailsPage = () => {
               onClick={() => setShowAssignModal(true)}
               style={{
                 padding: "10px 20px",
-                background: "#2563eb",
+                background: "#2d6a4f",
                 color: "#fff",
                 border: "none",
                 borderRadius: "10px",

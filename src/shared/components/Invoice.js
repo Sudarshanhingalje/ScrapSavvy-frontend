@@ -2,11 +2,11 @@ import jsPDF from "jspdf";
 import autoTable from "jspdf-autotable";
 
 // ── Flipkart-style Blue Theme ──────────────────────────────────────────
-// Primary  : #2874F0  (Flipkart blue)
+// Primary  : #2d6a4f  (Flipkart blue)
 // Dark     : #0D47A1  (deep navy)
 // Accent   : #FFD700  (gold – for highlights)
 // Light bg : #E8F0FE  (very light blue)
-// Mid blue : #1565C0
+// Mid blue : #2d6a4f
 
 export const generateInvoice = (order) => {
   const doc = new jsPDF();
