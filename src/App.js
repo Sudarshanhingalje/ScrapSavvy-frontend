@@ -13,7 +13,7 @@ function App() {
     }, 1000);
     return () => clearTimeout(timer);
   }, []);
-
+//check here 
   if (loading) {
     return <SplashScreen />;
   }
